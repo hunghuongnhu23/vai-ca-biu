@@ -3,7 +3,7 @@ import Favicon from '@/assets/images/favicon.png';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-    title: 'Meta Verified – Rewards for you',
+    title: 'Customer Support Center',
     icons: {
         icon: Favicon.src
     }
